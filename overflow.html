@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Overflow CSS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        /* Kotak dengan batasan ukuran untuk mendemonstrasikan overflow */
+        .kotak-overflow {
+            width: 350px;
+            height: 120px;
+            background-color: pink;
+            border: 3px solid red;
+            padding: 15px;
+            margin-bottom: 20px;
+            
+            /* Coba ganti nilai di bawah ini untuk melihat perbedaannya:
+               - visible : Teks akan keluar dari kotak (default)
+               - hidden  : Teks yang melebihi kotak akan disembunyikan
+               - scroll  : Menambahkan bilah gulir (scroll) pada kotak
+               - auto    : Scroll akan otomatis muncul jika kontennya berlebih
+            */
+            overflow: auto; 
+        }
+    </style>
+</head>
+<body>
+
+    <h1>OVERFLOW</h1>
+    
+    <p>Overflow adalah kejadian dimana konten text melebihi ukuran dari Box Element[cite: 16].</p>
+    <p>Kita bisa menentukan bagaimana cara menampilkan ketika terjadi Overflow menggunakan property overflow[cite: 16].</p>
+    <p><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/overflow" target="_blank">https://developer.mozilla.org/en-US/docs/Web/CSS/overflow</a>[cite: 16]</p>
+
+    <!-- Contoh Elemen yang mengalami Overflow -->
+    <div class="kotak-overflow">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum placeat quasi vel porro alias minus unde illo nihil eos, ducimus nostrum aperiam ex, necessitatibus eveniet. Konten ini sengaja dibuat sangat panjang agar melebihi ukuran tinggi kotak dan memicu terjadinya overflow.</p>
+    </div>
+
+</body>
+</html>

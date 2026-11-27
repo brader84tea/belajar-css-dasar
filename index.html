@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh CSS Layout</title>
+    <style>
+        /* Reset margin & padding bawaan browser */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* 1. HEADER */
+        header {
+            background-color: #1e293b;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* 2. NAVIGASI (Menggunakan Flexbox) */
+        nav {
+            background-color: #334155;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 6px 12px;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #475569;
+        }
+
+        /* 3. CONTAINER UTAMA (Menggunakan CSS Grid untuk membagi Konten & Sidebar) */
+        .container {
+            display: grid;
+            grid-template-columns: 3fr 1fr; /* Konten 3 bagian, Sidebar 1 bagian */
+            gap: 20px;
+            max-width: 1100px;
+            width: 100%;
+            margin: 20px auto;
+            padding: 0 20px;
+            flex: 1; /* Mendorong footer tetap di bawah */
+        }
+
+        /* KONTEN UTAMA */
+        main {
+            background-color: white;
+            padding: 24px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        main h2 {
+            margin-bottom: 12px;
+            color: #1e293b;
+        }
+
+        main p {
+            line-height: 1.6;
+            margin-bottom: 12px;
+        }
+
+        /* SIDEBAR */
+        aside {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        aside h3 {
+            margin-bottom: 10px;
+            color: #1e293b;
+        }
+
+        aside ul {
+            list-style-position: inside;
+            line-height: 1.8;
+        }
+
+        /* 4. FOOTER */
+        footer {
+            background-color: #1e293b;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 15px;
+            margin-top: auto;
+        }
+
+        /* RESPONSIF: Jika dibuka di layar HP, layout menjadi 1 kolom */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Pengenalan CSS Layout</h1>
+        <p>Mengatur tata letak komponen HTML agar tampilan web lebih menarik</p>
+    </header>
+
+    <nav>
+        <a href="#">Beranda</a>
+        <a href="#">Materi CSS</a>
+        <a href="#">Latihan</a>
+        <a href="#">Kontak</a>
+    </nav>
+
+    <div class="container">
+        <main>
+            <h2>Apa itu CSS Layout?</h2>
+            <p>
+                Selain menambahkan gaya (warna, font, ukuran) pada elemen HTML, CSS juga digunakan
+                untuk menyusun tata letak (layouting) halaman web.
+            </p>
+            <p>
+                Pada contoh halaman ini, menu navigasi disusun secara horizontal menggunakan
+                <strong>Flexbox</strong>, sedangkan bagian konten utama dan sidebar dibagi menjadi
+                dua kolom menggunakan <strong>CSS Grid</strong>.
+            </p>
+        </main>
+
+        <aside>
+            <h3>Teknik Layout Populer</h3>
+            <ul>
+                <li>Normal Flow</li>
+                <li>Display &amp; Position</li>
+                <li>Flexbox</li>
+                <li>CSS Grid</li>
+                <li>Float (Cara lama)</li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Latihan CSS Layout</p>
+    </footer>
+
+</body>
+</html>

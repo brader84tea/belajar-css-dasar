@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Outline CSS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .kotak-outline {
+            width: 400px;
+            padding: 30px;
+            background-color: pink;
+            
+            /* Border dasar */
+            border: 4px solid red;
+            
+            /* Pengaturan Outline (berada di luar border) */
+            outline: 5px solid blue;
+            outline-offset: 10px; /* Jarak antara border dengan outline */
+            
+            /* Sudut melengkung */
+            border-radius: 15px;
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="kotak-outline">
+        <h2>Contoh Kotak Outline</h2>
+        <p>Outline mirip seperti Border, lokasinya berada setelah Border. Outline tidak mengambil area dari Box sehingga tidak mengganggu ukuran layout.</p>
+    </div>
+
+</body>
+</html>
